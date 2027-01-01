@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // The Omarcade cabinet: an upright arcade machine, one game at a time.
@@ -39,9 +40,9 @@ Item {
     (manifest && manifest.id) ? manifest.id : "ridgetopai.omarcade.cabinet"
 
   // ---- theme ---------------------------------------------------------
-  readonly property color foreground: Color.foreground
-  readonly property color background: Color.background
-  readonly property color accent: Color.accent
+  readonly property color foreground: Commons.Color.foreground
+  readonly property color background: Commons.Color.background
+  readonly property color accent: Commons.Color.accent
 
   // The cabinet body sits slightly off the window ground so the machine
   // reads as an object standing in the panel rather than as the panel.

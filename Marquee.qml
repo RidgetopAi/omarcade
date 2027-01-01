@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // The Omarcade marquee: the best score across every installed game,
@@ -199,7 +200,7 @@ BarWidget {
         anchors.verticalCenter: parent.verticalCenter
         text: root.icon
         font.pixelSize: Style.font.body
-        color: root.bar ? root.bar.barForeground : Color.foreground
+        color: root.bar ? root.bar.barForeground : Commons.Color.foreground
       }
 
       Text {
@@ -215,7 +216,7 @@ BarWidget {
         font.pixelSize: Style.font.body
         // The score is the point; give it the full foreground weight
         // rather than the muted treatment a label would get.
-        color: root.bar ? root.bar.barForeground : Color.foreground
+        color: root.bar ? root.bar.barForeground : Commons.Color.foreground
       }
     }
   }
